@@ -1,0 +1,14 @@
+
+=== Load test (API texto) ===
+URL: http://127.0.0.1:8001/predict_text
+Total solicitudes: 500
+Concurrencia: 25
+Tiempo total (s): 1.7
+Throughput (req/s): 294.72
+HTTP 200: 500
+Errores: 0
+--- Latencias (ms) ---
+Promedio: 82.83
+p50: 79.54
+p95: 111.62
+p99: 125.08
